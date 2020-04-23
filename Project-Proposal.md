@@ -4,7 +4,7 @@
 * 201233297 Donghan Kim latencysnake@gmail.com<br>
 * 201635837 Sinjeong Lee mysjlove98@naver.com<br>
 * 201735877 Eunseo Jeong esjeong153@naver.com<br>
-* 201735881 Seoyeong Cho thduddkrak@naver.com<br>
+* 201735881 Soyeong Cho thduddkrak@naver.com<br>
 
 ### Brief description : <br>
 * Based on the embarrassing experience of ringing or alarm in public, We thought it would be nice if there was an application that automatically changed the mode when I forgot to change it to manner mode.<br>
