@@ -17,11 +17,48 @@ When I did not expect it, an embarrassed event occurs<br>
 
 1. The desired mode differed according to age youth mostly use silent mode, but the aged mostly use sound mode. we will implement a simple and kind UI that everyone can use simply.<br>
 
-2. Users can set sounds or vibration settings for each application as needed. there is someone wants a cellphone in a silent mode, but call or message is a sound mode. We may satisfy all of them.<br>
+2. Users can set sounds or vibration settings for each application as needed. there is someone wants a mobile in a silent mode, but call or message is a sound mode. We may satisfy all of them.<br>
 
 ### Usability : <br>
 
-There are many schedule management apps, but if you enter and manage schedules in this app, inconvenience is expected.
+Unlike other scheduled apps, you only need to set 'when' to avoid inconvenience.<br>
+
+### Difference : <br>
+
+<table border = "1" align = "center">
+<tr align = "center">
+<td colspan = "2"><b>Compare with a similar app (Mute by location)</b></td>
+</tr>
+<tr align = "center">
+<td>Complicated UI</td>
+<td>Simple UI</td>
+</tr>
+<tr align = "center">
+<td><i>Usability is poor</i> enter the schedule of the place in hours</td>
+<td><i>Usablitiy is good</i> enter only the silent mode time zone.</td>
+</tr>
+<tr align = "center">
+<td>Sound mode control by application is impossible</td>
+<td>It is possible to set the vibration or silence mode for each application</td>
+</tr>
+</table>
+<br>
+<br>
+<table border = "1" align = "center">
+<tr align = "center">
+<td colspan = "2"><b>Compare with a similar mode ("Not disturb mode" in android)</b></td>
+</tr>
+<tr align = "center">
+<td>No phone notifications at all, so user may miss call</td>
+<td>Even in silent mode, call notifiaction goes to user (not by sound)</td>
+</tr>
+<tr align = "center">
+<td>Sound mode control by application is impossible</td>
+<td>It is possible to set the vibration or silence mode for each application</td>
+</tr>
+</table>
+
+### Others : <br>
 
 <b>Individual works :</b><br>
 * Github Team webpage & Wiki page open: Donghan Kim<br>
@@ -34,9 +71,9 @@ There are many schedule management apps, but if you enter and manage schedules i
 * Coding<br>
 
 ## Key features :<br>
-* A function to automatically change into a manner mode when you enter a specified location.<br>
-* There is no awkward situation caused by the sound of the cell phone.<br>
-* Battery efficiency (not always turn on the GPS sensor. we would use a motion sensor.)<br>
+* A function to automatically change into a manner mode and a silent mode when you enter a specified location.<br>
+* There is no awkward situation caused by the sound of the mobile.<br>
+* Battery efficiency (not always turn on the GPS sensor. we would use a Wi-Fi and a motion sensor.)<br>
 
 ## Required technologies for implementation :<br>
 * Google map Api<br>
@@ -46,10 +83,11 @@ and maybe more..<br>
 
 ## Timeline :<br>
 <b>Expected to any extent; may increase or decrease</b><br>
+
 <table border="1" align = "center">
 <tr align = "center">
-<th>Date</th>
-<th>Schedule</th>
+<td><b>Date</b></td>
+<td><b>Schedule</b></td>
 </tr>
 <tr align = "center">
 <td>1st week (4/27 ~ 5/3)</td>
