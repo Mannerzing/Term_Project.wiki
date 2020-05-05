@@ -4,7 +4,7 @@
 * 201233297 Donghan Kim latencysnake@gmail.com<br>
 * 201635837 Shinjeong Lee mysjlove98@naver.com<br>
 * 201735877 Eunseo Jeong esjeong153@naver.com<br>
-* 201735881 Seoyeong Cho thduddkrak@naver.com<br>
+* 201735881 Soyeong Cho thduddkrak@naver.com<br>
 
 ## Brief description : <br>
 * Based on the embarrassing experience of ringing or alarm in public, We thought it would be nice if there was an application that automatically changed the mode when I forgot to change it to manner mode.<br>
@@ -77,7 +77,7 @@ Unlike other scheduled apps, you only need to set 'when' to avoid inconvenience.
 &nbsp; 1. When the time is pre-registered in the app by user, the app requests the location information.<br>
 &nbsp; 2. Requesting GPS location information and switching to vibration/silence mode if it matches the user's present location.<br>
 &nbsp;&nbsp; 2-1. If the user has not yet arrived at the location, request GPS again when sending data for more than 10 minutes using a gyro sensor.<br>
-&nbsp; 3.If the user is indoors and Wi-Fi is available, use it to request location information by replacing GPS.<br>
+&nbsp; 3. If the user is indoors and Wi-Fi is available, use it to request location information by replacing GPS.<br>
 
 ## Required technologies for implementation :<br>
 * Google map Api<br>
