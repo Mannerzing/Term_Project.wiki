@@ -62,8 +62,8 @@ Unlike other scheduled apps, you only need to set 'when' to avoid inconvenience.
 
 <b>Individual works :</b><br>
 * Github Team webpage & Wiki page open: Donghan Kim<br>
-* Create PPT file: Sinjeong Lee & Eunseo Jeong<br>
-* Presentation: Seoyeong Cho<br>
+* Create PPT file: Shinjeong Lee & Eunseo Jeong<br>
+* Presentation: Soyeong Cho<br>
 
 <b>Teamworks :</b><br>
 * Brainstorming<br>
