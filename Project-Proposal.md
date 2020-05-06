@@ -30,6 +30,10 @@ Unlike other scheduled apps, you only need to set 'when' to avoid inconvenience.
 <td colspan = "2"><b>Compare with a similar app (Mute by location)</b></td>
 </tr>
 <tr align = "center">
+<td><b>Mute by location</b></td>
+<td><b>Mannerzing</b></td>
+</tr>
+<tr align = "center">
 <td>Complicated UI</td>
 <td>Simple UI</td>
 </tr>
@@ -47,6 +51,10 @@ Unlike other scheduled apps, you only need to set 'when' to avoid inconvenience.
 <table border = "1" align = "center">
 <tr align = "center">
 <td colspan = "2"><b>Compare with a similar mode ("Not disturb mode" in android)</b></td>
+</tr>
+<tr align = "center">
+<td><b>Not disturb mode</b></td>
+<td><b>Mannerzing</b></td>
 </tr>
 <tr align = "center">
 <td>No phone notifications at all, so user may miss call</td>
