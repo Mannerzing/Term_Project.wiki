@@ -4,11 +4,12 @@
 <div align="center">
       <a href="https://youtu.be/-MvGCo1ItgY">
      <img 
-      src="https://img.youtube.com/vi/https://youtu.be/-MvGCo1ItgY/0.jpg" 
+      src="https://img.youtube.com/viMvGCo1ItgY/0.jpg" 
       alt="Everything Is AWESOME" 
       style="width:100%;">
       </a>
     </div>
+
 ## Team members information :<br>
 * 201233297 Donghan Kim latencysnake@gmail.com<br>
 * 201635837 Shinjeong Lee mysjlove98@naver.com<br>
