@@ -1,8 +1,13 @@
 # Title: Mannerzing<br>
 
 ## Demo Video
-<iframe width="560" height="315" src="https://www.youtube.com/watch?v=-MvGCo1ItgY&feature=youtu.be" frameborder="0" allowfullscreen></iframe>
-
+<object width="425" height="350">
+  <param name="movie" value="http://www.youtube.com/user/wwwLoveWatercom?v=BTRN1YETpyg" />
+  <param name="wmode" value="transparent" />
+  <embed src="https://youtu.be/-MvGCo1ItgY"
+         type="application/x-shockwave-flash"
+         wmode="transparent" width="425" height="350" />
+</object>
 
 ## Team members information :<br>
 * 201233297 Donghan Kim latencysnake@gmail.com<br>
