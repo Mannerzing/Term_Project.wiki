@@ -3,6 +3,7 @@
 ## Demo Video
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=-MvGCo1ItgY&feature=youtu.be)
 
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=https://youtu.be/-MvGCo1ItgY)
 ## Team members information :<br>
 * 201233297 Donghan Kim latencysnake@gmail.com<br>
 * 201635837 Shinjeong Lee mysjlove98@naver.com<br>
