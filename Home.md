@@ -1,7 +1,7 @@
 # Title: Mannerzing<br>
 
 ## Demo Video
-<iframe width="560" height="315" src="https://youtu.be/-MvGCo1ItgY" frameborder="0" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/watch?v=-MvGCo1ItgY&feature=youtu.be" frameborder="0" allowfullscreen></iframe>
 
 
 ## Team members information :<br>
