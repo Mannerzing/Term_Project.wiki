@@ -1,7 +1,7 @@
 # Title: Mannerzing<br>
 
 ## Demo Video
-[![IMAGE ALT TEXT HERE](https://www.youtube.com/watch?v=-MvGCo1ItgY&feature=youtu.be)](https://www.youtube.com/watch?v=-MvGCo1ItgY&feature=youtu.be)
+[![image alt text](https://www.youtube.com/watch?v=-MvGCo1ItgY&feature=youtu.be)](https://www.youtube.com/watch?v=-MvGCo1ItgY&feature=youtu.be)
 
 ## Team members information :<br>
 * 201233297 Donghan Kim latencysnake@gmail.com<br>
